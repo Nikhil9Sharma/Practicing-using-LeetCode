@@ -41,10 +41,12 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0389-find-the-difference) |
 ## Bit Manipulation
@@ -58,6 +60,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0389-find-the-difference) |
 ## Array
 |  |
