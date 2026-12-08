@@ -73,6 +73,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 | [0136-single-number](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0217-contains-duplicate) |
 | [1929-concatenation-of-array](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/1929-concatenation-of-array) |
+| [2256-minimum-average-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/2256-minimum-average-difference) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Math
 |  |
@@ -102,4 +103,8 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
