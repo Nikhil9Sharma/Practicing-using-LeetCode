@@ -46,6 +46,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0389-find-the-difference) |
@@ -90,6 +91,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0344-reverse-string) |
 ## Simulation
 |  |
