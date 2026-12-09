@@ -40,6 +40,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0389-find-the-difference) |
@@ -66,6 +67,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0066-plus-one) |
