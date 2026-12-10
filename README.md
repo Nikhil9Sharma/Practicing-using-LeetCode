@@ -47,6 +47,7 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0344-reverse-string) |
@@ -111,4 +112,12 @@ Daily LeetCode practice to strengthen SQL, database fundamentals, Java programmi
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/2256-minimum-average-difference) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Nikhil9Sharma/Practicing-using-LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
